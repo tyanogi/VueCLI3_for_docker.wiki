@@ -61,6 +61,14 @@ historyモードの場合は完全なURLを使用することが出来て「 htt
 ### Linter / Formatter
 - Linter/Formatter[[#]](https://hackmd.io/@chalkygames123/ryo9NvYSV?type=view)の設定を確認
 - 「TSLint」「ESLint(4種類)」から選択可能
+- Lintの実行タイミングを決める 「Lint on save(保存時のLint実行)」「Lint and fix on commit（コミット時のLint実行）」
 
 ### Unit Testing
+- ユニットテストのツールを選択
+- 「Mocha + Chai」[[#]](https://qiita.com/y_hokkey/items/f73ea6b3d5f6902396b6)と「Jest」から選択が可能
 ### E2E Testing
+- エンドツーエンドテストのツールを選択
+- 「Cypress」と「Nightwatch」から選択が可能
+
+## 参考文献
+- Vue CLI 3の変更点・使い方(vue-cliから@vue/cliにアップデート)，https://qiita.com/Junpei_Takagi/items/603d44f7885bd6519de2
